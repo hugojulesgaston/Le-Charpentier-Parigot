@@ -2,26 +2,34 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Image sonore</title>
 
 <style>
-
-body{
-    margin:0;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    background:transparent;
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden; /* aucun scroll */
+    background: transparent;
 }
 
-#image{
-    width:1200px;
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#image {
+    width: 80%;
+    height: 80%;
+    object-fit: contain; /* conserve les proportions */
+    cursor: pointer;
     display: block;
-    cursor:pointer;
 }
 </style>
 </head>
-<body>
 
 <img id="image" src="Bois Dormois.jpg">
 
